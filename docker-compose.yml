@@ -1,0 +1,13 @@
+version: "3.3"
+
+services:
+  task-api:
+    build: .
+    container_name: task-api
+    ports:
+      - "3000:3000"
+    environment:
+      APP_NAME: "Task API (Docker Local)"
+      ENVIRONMENT: "docker-local"
+      API_KEY: "local-demo-key"
+    restart: unless-stopped
